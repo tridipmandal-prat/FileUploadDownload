@@ -1,0 +1,25 @@
+{
+  "name": "uploaddownloadsystem",
+  "version": "1.0.0",
+  "description": "2 routes only",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tridipmandal-prat/FileUploadDownload.git"
+  },
+  "author": "tridip",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tridipmandal-prat/FileUploadDownload/issues"
+  },
+  "homepage": "https://github.com/tridipmandal-prat/FileUploadDownload#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "nodemon": "^3.1.10"
+  }
+}
